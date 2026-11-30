@@ -64,7 +64,8 @@ img {
   }
 
   // .emoji class are Twitter Images for Emojis from Emoji Toolbar
-  .view-content img:not(.emoji):not(.highlight-swatch) {
+  // .lpk-* / .lpk-card are from obsidian-link-peek plugin
+  .view-content img:not(.emoji, .highlight-swatch, [class*='lpk-'], .lpk-card img) {
     display: block;
     margin-right: auto;
     margin-left: auto;
