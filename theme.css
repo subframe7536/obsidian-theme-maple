@@ -1,4 +1,4 @@
-/* Maple Theme v1.5.20 For Obsidian */
+/* Maple Theme v1.5.21 For Obsidian */
 /* @settings
 id: maple-basic
 name: Maple Basic
@@ -456,7 +456,7 @@ settings:
       type: variable-text
       title: Setting Panel Header Title
       title.zh: 设置面板标题
-      default: Maple 1.5.20
+      default: Maple 1.5.21
       quotes: true
     - id: modal-setting-header-title-center
       type: class-toggle
@@ -2108,6 +2108,8 @@ settings:
           > - Shiki Highlighter
 
           > - AnyBlock
+
+          > - Link Peek
       description.zh: >-
           如果您发现某个插件显示不正常，请前往 [GitHub
           仓库](https://github.com/subframe7536/obsidian-theme-maple) 提交 issue。
@@ -2131,6 +2133,8 @@ settings:
           > - Shiki Highlighter
 
           > - AnyBlock
+
+          > - Link Peek
       markdown: true
     - id: title-calendar
       title: Calendar
@@ -6393,7 +6397,7 @@ img {
 .image-alt .image-embed[alt] .image-wrapper .image-resize-corner {
   transform: translateY(calc(-1 * var(--size-4-5)));
 }
-.image-alt .view-content img:not(.emoji):not(.highlight-swatch) {
+.image-alt .view-content img:not(.emoji, .highlight-swatch, [class*=lpk-], .lpk-card img) {
   display: block;
   margin-right: auto;
   margin-left: auto;
@@ -7317,7 +7321,7 @@ body.modal-setting-header:not(.is-mobile):not(.is-popout-modal) .modal-container
   container-type: inline-size;
 }
 body.modal-setting-header:not(.is-mobile):not(.is-popout-modal) .modal-container .mod-settings::before {
-  content: var(--setting-modal-header-title, "Maple 1.5.20");
+  content: var(--setting-modal-header-title, "Maple 1.5.21");
   position: absolute;
   left: var(--size-4-4);
   top: calc(var(--modal-header-height) * 2 / 3);

@@ -10,6 +10,7 @@ const pluginList = [
   'Settings Search',
   'Shiki Highlighter',
   'AnyBlock',
+  'Link Peek',
 ].map((name) => `> - ${name}`)
 
 export default Settings.create('maple-plugin', 'Maple Plugin').children([
